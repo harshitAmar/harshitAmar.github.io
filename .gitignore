@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+.next-dev/
+out/
+
+# TypeScript cache and generated Next.js types
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*oauth*.json
+credentials.json
+
+# OS and editor
+.DS_Store
+Thumbs.db
